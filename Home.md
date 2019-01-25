@@ -19,15 +19,16 @@ docker hub内で使用できる環境変数の値を表示する。
   ex) `index.docker.io/nagatax/gcc`
 
 - DOCKERFILE_PATH  
-  the dockerfile currently being built.
+  the dockerfile currently being built.  
   ex) `Dockerfile`
 
-- CACHE_TAG
-  the Docker repository tag being built.
+- CACHE_TAG  
+  the Docker repository tag being built.  
   ex) `develop`
 
 - IMAGE_NAME  
-  the name and tag of the Docker repository being built. (This variable is a combination of DOCKER_REPO:CACHE_TAG.)  
+  the name and tag of the Docker repository being built.  
+  (This variable is a combination of DOCKER_REPO:CACHE_TAG.)  
   ex) `index.docker.io/nagatax/gcc:develop`
 
 ## Advanced options for Autobuild and Autotest
