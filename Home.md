@@ -34,3 +34,11 @@ docker hub内で使用できる環境変数の値を表示する。
 ## Advanced options for Autobuild and Autotest
 
 [Advanced options for Autobuild and Autotest](https://docs.docker.com/docker-hub/builds/advanced/)
+
+## Execute the circleci on local machine
+
+```bash
+circleci local execute --job "job name" \
+    -e DOCKER_USER="User name of DockerHub" \
+    -e DOCKER_PASS="Password of DockerHub"
+```
