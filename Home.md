@@ -48,3 +48,17 @@ circleci local execute --job "job name" \
 ```bash
 export DOCKER_BUILDKIT=1
 ```
+
+## Build a docker image on circleci
+
+circleciでDockerイメージを作成する場合、.circleci/config.yml内に`setup_remote_docker`ステップを追加します。  
+詳細は[こちら](https://circleci.com/docs/ja/2.0/building-docker-images/) (circleiのサイトに飛びます)
+
+```yaml
+jobs:
+  build:
+    steps:
+      # ... アプリのビルド・テストに関する記述 ...
+
+      - setup_remote_docker
+```
