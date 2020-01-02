@@ -42,3 +42,9 @@ circleci local execute --job "job name" \
     -e DOCKER_USER="User name of DockerHub" \
     -e DOCKER_PASS="Password of DockerHub"
 ```
+
+## Enable BuildKit
+
+```bash
+export DOCKER_BUILDKIT=1
+```
